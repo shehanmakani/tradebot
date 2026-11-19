@@ -1,5 +1,7 @@
 # TradeBot 🤖📈
 
+[![tests](https://github.com/shehanmakani/tradebot/actions/workflows/tests.yml/badge.svg)](https://github.com/shehanmakani/tradebot/actions/workflows/tests.yml)
+
 AI-assisted daily trading system with a mandatory human approval gate.
 Analyzes your watchlist every morning, sends trade proposals to **Telegram** with one-tap ✅/❌ buttons, and fires approved orders via the **Alpaca API** — complete with stop-loss and take-profit on every position.
 
